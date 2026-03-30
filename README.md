@@ -1,16 +1,26 @@
 # OkAudit Claude Skills
 
-Claude-upload-ready IT audit skills organized as a virtual audit function.
+Claude-ready IT audit capabilities organized as a virtual audit team.
 
-This repository packages practical audit playbooks and specialist skills across identity, compliance, application security, network security, privacy, logging, vendor risk, and physical controls. The goal is not generic automation for its own sake. The goal is to make disciplined audit thinking faster, more consistent, and easier to operationalize.
+OkAudit Claude Skills packages the practical working parts of an IT audit function into reusable specialist skills. Instead of starting every engagement from a blank page, auditors and security practitioners can work from a structured library of playbooks, evidence-review workflows, control-testing helpers, and reporting-oriented skills.
 
-## Why This Repository Exists
+This repository covers **9 specialist audit roles** and **36 Claude-ready skills** across identity, compliance, application security, logging, network security, privacy, vendor risk, hardware and physical controls, and lead auditor workflows.
 
-Most security and compliance tooling is built for engineers first. Audit teams still spend too much time translating control objectives into evidence requests, test procedures, analysis workflows, and reporting language.
+## Why It Matters
 
-This repository packages those activities into focused Claude-ready skills so an auditor, consultant, GRC lead, or security practitioner can work from reusable structures instead of starting from a blank page each time.
+Traditional IT audits are often slowed down by fragmented evidence collection, inconsistent review quality, static checklists, and too much repeated setup work.
 
-## What You Will Find Here
+OkAudit Claude Skills is designed to help teams:
+
+- structure audit planning more consistently
+- improve evidence review and control analysis
+- standardize audit workflows across multiple domains
+- move faster from fieldwork to defensible reporting
+- operationalize reusable audit methods inside Claude
+
+This is not a generic prompt pack. It is a practitioner-built library intended to reflect how real audit and assurance work gets done.
+
+## The Virtual Audit Team
 
 Skills are grouped by audit role:
 
@@ -24,6 +34,17 @@ Skills are grouped by audit role:
 - `hardware-physical`
 - `vendor-risk`
 
+Across those roles, the library supports work spanning:
+
+- planning and scoping
+- evidence collection and review
+- control testing
+- risk analysis
+- issue identification
+- reporting and executive communication
+
+## What Each Skill Includes
+
 Each skill folder is Claude-upload-ready and contains:
 
 - `SKILL.md`
@@ -32,16 +53,40 @@ Each skill folder is Claude-upload-ready and contains:
 - `README.md`
 - optional `sample_input/`
 
+## Framework-Aware Coverage
+
+The broader OkAudit library is designed around practical control and assurance work across common frameworks and obligations, including:
+
+- SOC 2
+- ISO 27001
+- PCI-DSS
+- NIST
+- GDPR
+
+The emphasis is not on abstract framework mapping alone, but on usable workflows that help practitioners test, interpret, and report on control effectiveness.
+
+## Who This Is For
+
+This repository is especially useful for:
+
+- IT audit teams
+- internal audit functions
+- GRC practitioners
+- security consultants
+- compliance leaders
+- security program owners
+- teams building more repeatable assurance workflows
+
 ## Practitioner Positioning
 
-This repository is designed to reflect the work of a serious audit practitioner:
+OkAudit Claude Skills is intentionally positioned around audit practice, not just automation:
 
 - risk-based rather than checklist-only
 - oriented toward evidence quality and defensible conclusions
 - useful across planning, fieldwork, analysis, and reporting
 - grounded in real audit domains rather than generic AI prompts
 
-If the source repository is the build system for the skill library, this repository is the curated distribution layer for practitioners who want skills that are ready to use.
+If the source repository is the build system for the skill library, this repository is the distribution layer for practitioners who want skills that are ready to use.
 
 ## How To Use
 
@@ -68,19 +113,8 @@ This is the Claude distribution repository for OkAudit.
 - The source development repository is where skills are built, tested, and evolved.
 - This repository is where they are packaged for direct Claude use.
 
-## Intended Audience
-
-This repository is especially useful for:
-
-- IT auditors
-- security consultants
-- GRC practitioners
-- internal audit teams
-- compliance leaders
-- security program owners who need better audit structure
-
 ## Notes
 
 - Skills are packaged individually so they can be zipped and uploaded one at a time.
 - Role-based grouping is preserved to make the library easier to browse.
-- The focus is audit utility, not flashy automation.
+- The focus is disciplined audit execution rather than flashy automation.
