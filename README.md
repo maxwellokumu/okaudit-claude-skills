@@ -113,6 +113,10 @@ This is the Claude distribution repository for OkAudit.
 - The source development repository is where skills are built, tested, and evolved.
 - This repository is where they are packaged for direct Claude use.
 
+Source repository:
+
+- **OkAudit Core**: https://github.com/maxwellokumu/OkAudit
+
 ## Notes
 
 - Skills are packaged individually so they can be zipped and uploaded one at a time.
